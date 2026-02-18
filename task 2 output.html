@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<!-- saved from url=(0060)file:///C:/Users/Gowtham/Desktop/java%20task%2012/task2.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        class Person {
+            static country = "India";
+
+            constructor(name) {
+                this.name = name;
+            }
+
+            static greet() {
+                console.log("Welcome!");
+            }
+
+            introduce() {
+                console.log("Name: " + this.name);
+            }
+        }
+
+        class Student extends Person {
+            #marks;
+
+            constructor(name, marks) {
+                super(name);
+                this.#marks = marks;
+            }
+
+            showMarks() {
+                console.log("Marks: " + this.#marks);
+            }
+        }
+
+        Person.greet();
+
+        const s1 = new Student("Meena", 90);
+
+        s1.introduce();
+
+        s1.showMarks();
+
+        console.log("Country: " + Person.country);
+    </script>
+
+
+</body></html>

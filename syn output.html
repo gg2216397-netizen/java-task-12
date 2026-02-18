@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)file:///C:/Users/Gowtham/Desktop/java%20task%2012/syn.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p id="output">Message printed after 2 seconds!</p>
+    <p id="counter">Counter: 5</p>
+
+    <script>
+        console.log("Start");
+        console.log("This runs immediately");
+
+        setTimeout(function () {
+            console.log();
+            document.getElementById("output").textContent =
+                "Message printed after 2 seconds!";
+        }, 2000);
+
+        let count = 1;
+
+        let interval = setInterval(function () {
+            document.getElementById("counter").textContent = "Counter: " + count;
+
+            console.log("Counter:", count);
+
+            count++;
+
+            if (count > 5) {
+                clearInterval(interval);
+                console.log("Counter stopped");
+            }
+        }, 1000);
+    </script>
+
+
+</body></html>
